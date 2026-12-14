@@ -29,3 +29,35 @@ Identificadores del proyecto: paquete `com.tecnosolutions.modogracia`, esquema `
 - Guardar videos de la parroquia en el propio aparato y verlos sin internet.
 - Recibir correcciones de texto e imágenes por actualización, sin generar otro APK.
 
+## Mapa de la app
+
+Cinco pestañas. El resto son pantallas que se abren encima.
+
+```mermaid
+flowchart TD
+  subgraph pestanas [Pestañas]
+    Inicio
+    Niveles
+    Juegos
+    Temas
+    Ajustes
+  end
+  Inicio --> Nivel["Nivel: bloques y modo"]
+  Niveles --> Nivel
+  Nivel --> Partida["Partida: memoria, orden, mostrar, cuál o crucigrama"]
+  Juegos --> Mandamientos["Diez mandamientos"]
+  Juegos --> Moises["Historia de Moisés"]
+  Temas --> Galeria["Galería de escenas"]
+  Ajustes --> Video["Reproductor local"]
+```
+
+| Pestaña | Qué hace |
+| --- | --- |
+| Inicio | «Arma el juego». El tablero de los seis niveles, para entrar directo. |
+| Niveles | El mismo camino, presentado como recorrido: del primer anuncio a la Confirmación. |
+| Juegos | Temas ya armados. Cada tarjeta es un tema; los botones son sus variantes. |
+| Temas | Galería de las escenas con dibujo, filtrable por nivel. Tres columnas. |
+| Ajustes | Versión, canal, runtime, búsqueda de actualización y videos del teléfono. |
+
+La app gira. En horizontal el tablero y los juegos se reacomodan; en los juegos listos la imagen y las opciones comparten la pantalla sin scroll.
+
