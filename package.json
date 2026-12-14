@@ -53,6 +53,7 @@
     "prebuild:clean": "expo prebuild --clean",
     "build:dev:android": "eas build --platform android --profile development",
     "build:dev:ios": "eas build --platform ios --profile development",
+    "build:dev:ios:simulator": "eas build --platform ios --profile development-simulator",
     "lint": "expo lint"
   },
   "private": true
