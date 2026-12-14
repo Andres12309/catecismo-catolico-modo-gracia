@@ -334,3 +334,6 @@ Proyecto en EAS: [modo-gracia](https://expo.dev/accounts/andresdev1868/projects/
 
 **Un video de catequesis.** No hace falta tocarlo en el repo. En el APK, Ajustes → Cargar video.
 
+## Qué queda fuera de este repositorio
+
+Las carpetas nativas generadas, el keystore (lo guarda EAS) y los videos que cada teléfono carga en local. El canal preview y el de producción son distintos: publicar en uno no mueve el otro.
