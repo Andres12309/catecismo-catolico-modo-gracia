@@ -3,6 +3,7 @@ import { useLocalSearchParams } from 'expo-router';
 
 import { CrucigramaJuego } from '@/components/catequesis/crucigrama';
 import { CualJuego, MemoriaJuego, MostrarJuego, OrdenJuego } from '@/components/catequesis/imagen-juegos';
+import { OrdenHistoria } from '@/components/catequesis/orden-historia';
 import { AppBar, Screen, Title } from '@/components/catequesis/ui';
 import { getLevel } from '@/data/catequesis';
 import { crucigramaPorId } from '@/data/crucigramas';
@@ -25,6 +26,11 @@ export default function PartidaScreen() {
 
   if (level && puzzle) {
     return <CrucigramaJuego key={`${puzzle.id}-${equipos}`} equipos={equipos} level={level} puzzle={puzzle} />;
+  }
+
+  if (level && modo === 'orden' && level.id === 'reconciliacion') {
+    const bloques = raw.split(',').filter(Boolean);
+    return <OrdenHistoria key={`${raw}-${equipos}`} bloques={bloques} equipos={equipos} level={level} />;
   }
 
   if (!level || !esModo(modo) || picked.length === 0) {
