@@ -44,7 +44,7 @@ export const bloques: Bloque[] = [
   { id: 'i-orar', levelId: 'iniciacion', orden: 6, title: 'Rezar', abarca: 'Gracias, pedir y decir amén.' },
   { id: 'i-casa', levelId: 'iniciacion', orden: 7, title: 'La familia de Dios', abarca: 'El domingo, la parroquia y vivir con otros.' },
 
-  { id: 'r-dios', levelId: 'reconciliacion', orden: 1, title: 'Quién es Dios', abarca: 'El Alfa y la Omega, el infinito, y que nada creado es más grande.' },
+  { id: 'r-dios', levelId: 'reconciliacion', orden: 1, title: 'Quién es Dios', abarca: 'Dios ya estaba antes del mundo, y nada creado es más grande que él.' },
   { id: 'r-trinidad', levelId: 'reconciliacion', orden: 2, title: 'La Trinidad', abarca: 'Un solo Dios y tres Personas.' },
   { id: 'r-creacion', levelId: 'reconciliacion', orden: 3, title: 'La creación', abarca: 'Los siete días, en orden.' },
   { id: 'r-imagen', levelId: 'reconciliacion', orden: 4, title: 'Imagen y semejanza', abarca: 'El aliento de vida, la igual dignidad y el cuidado de lo creado.' },
