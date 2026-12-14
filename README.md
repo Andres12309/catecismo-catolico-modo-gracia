@@ -186,3 +186,29 @@ Ajustes muestra versión, número de compilación, canal, runtime y el identific
 
 La base no se abre al arrancar. Si el binario todavía no trae `expo-sqlite`, la pantalla lo dice y el resto de la app sigue.
 
+## Cómo está armado el código
+
+Expo SDK 58, React Native 0.88, React 19, Expo Router y el compilador de React. Las carpetas `ios/` y `android/` no se editan: las genera el build (generación nativa continua). El comportamiento nativo vive en `app.json` y en los plugins.
+
+```
+src/app/                  pantallas. Cada archivo es una ruta.
+  (tabs)/                 Inicio, Niveles, Juegos, Temas, Ajustes
+  nivel/[id].tsx          armar la partida de un nivel
+  partida.tsx             memoria, orden, mostrar, cuál, crucigrama
+  juego/mandamientos.tsx  puente hacia el juego de los mandamientos
+  juego/moises.tsx        puente hacia el juego de Moisés
+  video/[id].tsx          reproductor de un video local
+src/components/catequesis UI, tablero, juegos, marcador
+src/data/                 niveles, escenas, crucigramas, mandamientos, Moisés
+src/lib/                  SQLite, videos, actualizaciones, sonido y vibración
+src/constants/palette.ts  colores
+assets/temas/             escenas del camino
+assets/mandamientos/      niños y adolescentes, separadas
+assets/moises/            lo que no estaba ya en temas
+assets/sonidos/           acierto, error, fiesta, toque
+```
+
+El alias `@/` apunta a `src/`. Las rutas se importan con `expo-router` (`Link`, `router`, `useLocalSearchParams`).
+
+Los módulos nativos que pueden faltar en un cliente viejo (`expo-sqlite`, `expo-updates`, `expo-video`, `expo-haptics`, `expo-audio`) se cargan dentro de `try/catch`. Un `require` suelto en la raíz tumbaría ese cliente.
+
