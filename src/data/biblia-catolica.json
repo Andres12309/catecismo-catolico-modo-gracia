@@ -139,6 +139,7 @@
   ],
   "historia": [
     {"id": "dios-ya-estaba", "orden": 1, "libro": "genesis", "relato": "Antes del mundo", "bloques": ["r-dios", "b-dios"], "pregunta": "Antes del mundo. Antes de que hubiera sol, mar o personas, ¿quién ya estaba?", "opciones": ["Dios", "El sol", "El mar"], "correcta": 0, "pista": "El sol y el mar son parte del mundo. El mundo empezó después.", "porque": "El mundo tuvo un comienzo. Dios no: él ya estaba."},
-    {"id": "dios-mayor", "orden": 2, "libro": "genesis", "relato": "Antes del mundo", "bloques": ["r-dios", "b-dios"], "pregunta": "Antes del mundo. ¿Hay algo de lo creado que sea más grande que Dios?", "opciones": ["No. Nada es más grande que Dios", "Sí, el sol", "Sí, un rey"], "correcta": 0, "pista": "El sol y los reyes también fueron hechos.", "porque": "Dios hizo todo. Nada de lo que él hizo es más grande que él."}
+    {"id": "dios-mayor", "orden": 2, "libro": "genesis", "relato": "Antes del mundo", "bloques": ["r-dios", "b-dios"], "pregunta": "Antes del mundo. ¿Hay algo de lo creado que sea más grande que Dios?", "opciones": ["No. Nada es más grande que Dios", "Sí, el sol", "Sí, un rey"], "correcta": 0, "pista": "El sol y los reyes también fueron hechos.", "porque": "Dios hizo todo. Nada de lo que él hizo es más grande que él."},
+    {"id": "mundo-empieza", "orden": 3, "libro": "genesis", "relato": "Antes del mundo", "bloques": ["r-dios"], "pregunta": "Antes del mundo. ¿Quién tuvo comienzo, Dios o el mundo?", "opciones": ["El mundo", "Dios", "Los dos a la vez"], "correcta": 0, "pista": "Dios ya estaba cuando todavía no había mundo.", "porque": "El mundo empezó cuando Dios lo hizo. Dios ya estaba antes."}
   ]
 }
