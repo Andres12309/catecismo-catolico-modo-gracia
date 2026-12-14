@@ -138,6 +138,7 @@
     {"id": "apocalipsis", "nombre": "Apocalipsis", "sigla": "Ap", "testamento": "nuevo", "parte": "apocalipsis", "orden": 73, "deuterocanonico": false, "queDiceLaIglesia": "Una carta de esperanza para comunidades perseguidas. El Cordero vence, y Dios enjuga las lágrimas. No es un horario de miedos.", "caracteristicas": ["Las siete iglesias", "El Cordero degollado y de pie", "El cielo nuevo y la tierra nueva"], "lugarEnLaHistoria": "Cierra la Biblia: la historia termina en Dios con su pueblo."}
   ],
   "historia": [
-    {"id": "dios-ya-estaba", "orden": 1, "libro": "genesis", "relato": "Antes del mundo", "bloques": ["r-dios", "b-dios"], "pregunta": "Antes del mundo. Antes de que hubiera sol, mar o personas, ¿quién ya estaba?", "opciones": ["Dios", "El sol", "El mar"], "correcta": 0, "pista": "El sol y el mar son parte del mundo. El mundo empezó después.", "porque": "El mundo tuvo un comienzo. Dios no: él ya estaba."}
+    {"id": "dios-ya-estaba", "orden": 1, "libro": "genesis", "relato": "Antes del mundo", "bloques": ["r-dios", "b-dios"], "pregunta": "Antes del mundo. Antes de que hubiera sol, mar o personas, ¿quién ya estaba?", "opciones": ["Dios", "El sol", "El mar"], "correcta": 0, "pista": "El sol y el mar son parte del mundo. El mundo empezó después.", "porque": "El mundo tuvo un comienzo. Dios no: él ya estaba."},
+    {"id": "dios-mayor", "orden": 2, "libro": "genesis", "relato": "Antes del mundo", "bloques": ["r-dios", "b-dios"], "pregunta": "Antes del mundo. ¿Hay algo de lo creado que sea más grande que Dios?", "opciones": ["No. Nada es más grande que Dios", "Sí, el sol", "Sí, un rey"], "correcta": 0, "pista": "El sol y los reyes también fueron hechos.", "porque": "Dios hizo todo. Nada de lo que él hizo es más grande que él."}
   ]
 }
