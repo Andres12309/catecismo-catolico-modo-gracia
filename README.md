@@ -21,3 +21,11 @@ Modo Gracia arma la sesión en el teléfono: el catequista elige nivel, bloques 
 
 Identificadores del proyecto: paquete `com.tecnosolutions.modogracia`, esquema `modogracia`, versión `1.0.0`.
 
+## Para qué sirve en la sala
+
+- Recorrer el camino de la iniciación cristiana sin preparar materiales sueltos.
+- Jugar en equipo (de 1 a 4) con marcador, podio, vibración y un sonido breve en el acierto.
+- Proyectar o pasar el teléfono: las pantallas de juego ocupan la vista y no se desplazan.
+- Guardar videos de la parroquia en el propio aparato y verlos sin internet.
+- Recibir correcciones de texto e imágenes por actualización, sin generar otro APK.
+
