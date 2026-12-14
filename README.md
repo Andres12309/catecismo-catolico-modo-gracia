@@ -61,3 +61,25 @@ flowchart TD
 
 La app gira. En horizontal el tablero y los juegos se reacomodan; en los juegos listos la imagen y las opciones comparten la pantalla sin scroll.
 
+## Los seis niveles
+
+Cada nivel agrupa bloques. Cada bloque agrupa escenas. Hay **215 escenas** y **43 bloques**. La prioridad (`Primero`, `Seguir`, `Más`) decide qué entra primero cuando el modo tiene cupo.
+
+| | Nivel | Para quién | Idea |
+| --- | --- | --- | --- |
+| 1 | Iniciación cristiana | Niños que empiezan, con su familia | Dios, Jesús, María, el bautismo, el mundo, la oración y la parroquia. |
+| 2 | Reconciliación | Primera confesión | Trinidad, creación, imagen de Dios, pecado original, Abraham, José y la liberación. |
+| 3 | Eucaristía | Primera Comunión | Del domingo al envío: Palabra, altar, entrega, comunión. |
+| 4 | Año bíblico | Después de la primera Comunión | De la creación al Nuevo Testamento, en orden. |
+| 5 | Promesas bautismales | Antes de la Confirmación | El Credo, dicho con la Iglesia. |
+| 6 | Confirmación | Adolescentes que completan la iniciación | El Espíritu, el obispo, la Biblia, lo que la Iglesia pide y la misión. |
+
+<p align="center">
+  <img src="assets/temas/cruz.jpg" width="16%" alt="La cruz" />
+  <img src="assets/temas/maria.jpg" width="16%" alt="María" />
+  <img src="assets/temas/agua.jpg" width="16%" alt="El bautismo" />
+  <img src="assets/temas/pan.jpg" width="16%" alt="El pan" />
+  <img src="assets/temas/paloma.jpg" width="16%" alt="El Espíritu" />
+  <img src="assets/temas/iglesia.jpg" width="16%" alt="La Iglesia" />
+</p>
+
