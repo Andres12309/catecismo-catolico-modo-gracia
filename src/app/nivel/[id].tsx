@@ -5,6 +5,7 @@ import { useLocalSearchParams } from 'expo-router';
 import { AppBar, EquiposPicker, Screen, Title } from '@/components/catequesis/ui';
 import { useGo } from '@/components/catequesis/use-go';
 import { Palette } from '@/constants/palette';
+import { pasosParaBloques } from '@/data/biblia';
 import { getLevel } from '@/data/catequesis';
 import { crucigramasDe } from '@/data/crucigramas';
 import { bloquesDe, modos, paraPartida, temasDe, temasDelBloque, type Modo } from '@/data/temas';
@@ -38,10 +39,16 @@ export default function NivelScreen() {
 
   const cruces = crucigramasDe(level.id);
   const esCrucigrama = modo === 'crucigrama';
+  const ordenHistoria = level.id === 'reconciliacion' && modo === 'orden';
+  const pasosOrden = ordenHistoria ? pasosParaBloques(activos) : [];
   const marcados = temasDe(level.id).filter((tema) => activos.includes(tema.bloqueId));
-  const partida = esCrucigrama ? [] : paraPartida(marcados, modo);
+  const partida = esCrucigrama || ordenHistoria ? [] : paraPartida(marcados, modo);
   const regla = modos.find((item) => item.id === modo);
-  const ready = esCrucigrama ? cruces.some((item) => item.id === cruce) : partida.length >= (regla?.min ?? 1);
+  const ready = ordenHistoria
+    ? pasosOrden.length >= 3
+    : esCrucigrama
+      ? cruces.some((item) => item.id === cruce)
+      : partida.length >= (regla?.min ?? 1);
   const enPartida = new Set(partida.map((tema) => tema.id));
 
   function toggle(bloqueId: string) {
@@ -59,11 +66,24 @@ export default function NivelScreen() {
           disabled={!ready}
           onPress={() => {
             sentir('fiesta');
-            go.armar(level.id, modo, esCrucigrama && cruce ? [cruce] : partida.map((tema) => tema.id), equipos);
+            go.armar(
+              level.id,
+              modo,
+              esCrucigrama && cruce ? [cruce] : ordenHistoria ? activos : partida.map((tema) => tema.id),
+              equipos,
+            );
           }}
           style={[styles.go, { backgroundColor: level.color }, !ready && styles.goOff]}>
           <Text style={styles.goText}>
-            {esCrucigrama ? 'Jugar crucigrama' : ready ? `${regla?.label ?? 'Jugar'} · ${partida.length}` : `Elige ${regla?.min ?? 1}`}
+            {esCrucigrama
+              ? 'Jugar crucigrama'
+              : ordenHistoria
+                ? ready
+                  ? `Ordenar · ${pasosOrden.length}`
+                  : 'Elige 3'
+                : ready
+                  ? `${regla?.label ?? 'Jugar'} · ${partida.length}`
+                  : `Elige ${regla?.min ?? 1}`}
           </Text>
         </Pressable>
       }>
@@ -71,7 +91,9 @@ export default function NivelScreen() {
       <Text style={styles.cuenta}>
         {esCrucigrama
           ? 'Ya viene armado, con varios temas. Aquí no se eligen escenas.'
-          : `${partida.length} ${partida.length === 1 ? 'escena' : 'escenas'} en la partida`}
+          : ordenHistoria
+            ? 'Cada pregunta dice de qué historia habla. El orden es el de la Biblia, no el de las imágenes.'
+            : `${partida.length} ${partida.length === 1 ? 'escena' : 'escenas'} en la partida`}
       </Text>
       <View style={styles.modes}>
         {modos.map((item) => {
@@ -113,6 +135,7 @@ export default function NivelScreen() {
         const on = activos.includes(bloque.id);
         const temas = temasDelBloque(bloque.id);
         const entran = on ? temas.filter((tema) => enPartida.has(tema.id)).length : 0;
+        const preguntasBloque = ordenHistoria ? pasosParaBloques([bloque.id]).length : 0;
         return (
           <Pressable
             key={bloque.id}
@@ -127,7 +150,11 @@ export default function NivelScreen() {
               <View style={styles.copy}>
                 <Text style={styles.bloqueTitle}>{bloque.title}</Text>
                 <Text style={styles.abarca}>
-                  {on ? `${entran} de ${temas.length}` : `${temas.length} escenas`}
+                  {ordenHistoria
+                    ? `${preguntasBloque} ${preguntasBloque === 1 ? 'pregunta' : 'preguntas'}`
+                    : on
+                      ? `${entran} de ${temas.length}`
+                      : `${temas.length} escenas`}
                 </Text>
               </View>
               <View style={[styles.mark, on && { backgroundColor: level.color, borderColor: level.color }]}>
