@@ -36,6 +36,12 @@
       "nombre": "Evangelios",
       "testamento": "nuevo",
       "queDiceLaIglesia": "Mateo, Marcos, Lucas y Juan cuentan la vida, la muerte y la resurrección de Jesús. Son cuatro miradas del mismo Señor."
+    },
+    {
+      "id": "hechos",
+      "nombre": "Hechos de los Apóstoles",
+      "testamento": "nuevo",
+      "queDiceLaIglesia": "Cuenta cómo el Espíritu Santo pone en camino a la Iglesia, desde Jerusalén hasta los confines."
     }
   ],
   "libros": [
