@@ -212,3 +212,19 @@ El alias `@/` apunta a `src/`. Las rutas se importan con `expo-router` (`Link`, 
 
 Los módulos nativos que pueden faltar en un cliente viejo (`expo-sqlite`, `expo-updates`, `expo-video`, `expo-haptics`, `expo-audio`) se cargan dentro de `try/catch`. Un `require` suelto en la raíz tumbaría ese cliente.
 
+### Dónde vive cada contenido
+
+| Quiero cambiar… | Archivo |
+| --- | --- |
+| Una frase o el orden de una escena | `src/data/mapa.ts` |
+| Qué dibujo usa esa escena | el campo `imagen` en `mapa.ts` y el `require` en `src/data/imagenes.ts` |
+| Un modo, su mínimo o su cupo | `src/data/temas.ts` |
+| Un crucigrama | `src/data/crucigramas.ts` |
+| La frase de un mandamiento | `src/data/mandamientos.ts` (`voces.ninos` o `voces.adolescentes`) |
+| La pintura de un mandamiento | el JPG del mismo nombre en `assets/mandamientos/…`. El `require` ya es literal. |
+| Una etapa, pregunta o adivinanza de Moisés | `src/data/moises.ts` |
+| Un tema de la pestaña Juegos | `src/data/juegos-listos.ts` |
+| Un color | `src/constants/palette.ts` |
+
+Los `require` de imágenes tienen que ser literales. Un camino armado con variables no lo resuelve el empaquetador.
+
