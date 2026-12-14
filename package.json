@@ -55,6 +55,7 @@
     "build:dev:ios": "eas build --platform ios --profile development",
     "build:dev:ios:simulator": "eas build --platform ios --profile development-simulator",
     "build:preview:android": "eas build --platform android --profile preview",
+    "build:preview:ios": "eas build --platform ios --profile preview",
     "lint": "expo lint"
   },
   "private": true
