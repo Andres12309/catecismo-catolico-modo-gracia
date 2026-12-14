@@ -24,6 +24,12 @@
       "nombre": "Libros sapienciales",
       "testamento": "antiguo",
       "queDiceLaIglesia": "Enseñan a rezar y a vivir con sabiduría. No son un relato seguido: son oración, consejo y pregunta delante de Dios."
+    },
+    {
+      "id": "profeticos",
+      "nombre": "Libros proféticos",
+      "testamento": "antiguo",
+      "queDiceLaIglesia": "Los profetas hablan en nombre de Dios: llaman a volver a él y mantienen viva la espera del Salvador."
     }
   ],
   "libros": [
