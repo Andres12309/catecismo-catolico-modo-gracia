@@ -103,3 +103,16 @@ La partida se abre en `/partida` con el nivel, el modo, los temas y los equipos 
 
 Solo entran escenas que tienen dibujo. Si un bloque mezcla frases con imagen y frases sin imagen, la partida se queda con las primeras.
 
+### Crucigramas
+
+Siete cruces, uno o dos por nivel. Las pistas usan el vocabulario de ese tramo, no una definición de diccionario.
+
+| Nivel | Cruce |
+| --- | --- |
+| Iniciación | Los primeros nombres |
+| Reconciliación | Quién es Dios · La historia de la salvación |
+| Eucaristía | La Misa |
+| Año bíblico | La Escritura |
+| Promesas | El Credo |
+| Confirmación | Confirmados |
+
