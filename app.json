@@ -3,6 +3,9 @@
     "name": "Modo Gracia",
     "slug": "modo-gracia",
     "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "modogracia",
