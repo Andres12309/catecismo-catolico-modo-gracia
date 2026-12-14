@@ -30,6 +30,12 @@
       "nombre": "Libros proféticos",
       "testamento": "antiguo",
       "queDiceLaIglesia": "Los profetas hablan en nombre de Dios: llaman a volver a él y mantienen viva la espera del Salvador."
+    },
+    {
+      "id": "evangelios",
+      "nombre": "Evangelios",
+      "testamento": "nuevo",
+      "queDiceLaIglesia": "Mateo, Marcos, Lucas y Juan cuentan la vida, la muerte y la resurrección de Jesús. Son cuatro miradas del mismo Señor."
     }
   ],
   "libros": [
