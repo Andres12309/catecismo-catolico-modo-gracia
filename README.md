@@ -298,3 +298,27 @@ Si las versiones nativas se desalinean: `npx expo install --fix`.
 | `npm run build:preview:android` | APK interno del canal preview |
 | `npm run build:prod:android` | Build de producción |
 
+## Builds y actualizaciones
+
+Tres perfiles en `eas.json`. El CLI se invoca con `npx eas-cli`.
+
+| Perfil | Qué instala | Canal | Cuándo usarlo |
+| --- | --- | --- | --- |
+| `development` | APK con cliente de desarrollo | — | Programar contra Metro. Las actualizaciones OTA no se aplican. |
+| `preview` | APK interno, sin cliente de desarrollo | `preview` | Probar en el teléfono lo que verá la catequesis, y recibir updates. |
+| `production` | Tienda. `autoIncrement` activo | `production` | Publicar. |
+
+Android, en desarrollo y en preview, sale como APK interno. El runtime sigue la versión de `app.json` (`1.0.0`): un update solo entra en un binario con ese mismo runtime. Subir la versión de la app exige un build nuevo.
+
+Publicar JavaScript y recursos al canal preview, sin otro APK:
+
+```bash
+npx eas-cli update --channel preview --platform android --environment preview --message "Qué cambió" --non-interactive
+```
+
+En el teléfono con el APK preview: Ajustes → Buscar actualización.
+
+Un cambio de módulo nativo (un plugin nuevo, una librería con código nativo) no viaja por update. Hay que generar otro build. Texto, lógica JS e imágenes sí viajan.
+
+Proyecto en EAS: [modo-gracia](https://expo.dev/accounts/andresdev1868/projects/modo-gracia).
+
