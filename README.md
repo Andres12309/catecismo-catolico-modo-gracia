@@ -116,3 +116,7 @@ Siete cruces, uno o dos por nivel. Las pistas usan el vocabulario de ese tramo, 
 | Promesas | El Credo |
 | Confirmación | Confirmados |
 
+## Juegos listos
+
+La pestaña Juegos no parte por edades ni por niveles. Lista temas. El grupo de edad, cuando hace falta, se pregunta dentro del juego.
+
