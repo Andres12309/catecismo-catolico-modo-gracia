@@ -250,3 +250,21 @@ Los `require` de imágenes tienen que ser literales. Un camino armado con variab
 - El nombre del archivo dice lo que la imagen representa, y las de un grupo viven en su carpeta.
 - Los juegos listos no usan `ScrollView`. Llenan la pantalla con flex. La pantalla general (`Screen`) sí desplaza, porque es una lista.
 
+## Pila
+
+| | |
+| --- | --- |
+| Expo | 58 |
+| React Native | 0.88 |
+| React | 19 |
+| Navegación | Expo Router, pestañas nativas |
+| Imágenes | expo-image |
+| Animación | react-native-reanimated 4 |
+| Datos locales | expo-sqlite |
+| Video | expo-video y expo-document-picker |
+| Sonido y vibración | expo-audio y expo-haptics |
+| Actualizaciones | expo-updates, runtime por `appVersion` |
+| Builds | EAS Build y EAS Update |
+
+El gestor es npm. Para dependencias de Expo se usa `npx expo install`, que fija la versión compatible con el SDK. No se usa `npm install` suelto para paquetes de Expo.
+
