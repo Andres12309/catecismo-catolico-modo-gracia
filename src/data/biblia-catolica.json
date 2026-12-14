@@ -12,6 +12,12 @@
       "nombre": "Pentateuco",
       "testamento": "antiguo",
       "queDiceLaIglesia": "Son los cinco primeros libros. La Iglesia los lee como el comienzo: Dios crea, elige un pueblo y le da su ley."
+    },
+    {
+      "id": "historicos",
+      "nombre": "Libros históricos",
+      "testamento": "antiguo",
+      "queDiceLaIglesia": "Cuentan cómo el pueblo vive la tierra, los reyes, el destierro y la vuelta. Dios sigue actuando en esa historia."
     }
   ],
   "libros": [
