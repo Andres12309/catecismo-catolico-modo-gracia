@@ -322,3 +322,15 @@ Un cambio de módulo nativo (un plugin nuevo, una librería con código nativo) 
 
 Proyecto en EAS: [modo-gracia](https://expo.dev/accounts/andresdev1868/projects/modo-gracia).
 
+## Sumar contenido
+
+**Una escena del camino.** En `mapa.ts`, una línea `t(...)` dentro del bloque que le toca, con prioridad 1, 2 o 3. Si lleva dibujo, el id de imagen tiene que existir en `imagenes.ts` y el JPG en `assets/temas/`. La galería de Temas la muestra sola.
+
+**Una pintura de mandamiento.** Se reemplaza el JPG conservando el nombre (`01-amar-a-dios.jpg`, etc.). La frase de `mandamientos.ts` tiene que contar lo mismo que se ve. Niños y adolescentes no comparten archivo.
+
+**Una etapa de Moisés.** Se agrega la etapa en `etapasMoises`, tres preguntas en `preguntasMoises` y dos adivinanzas en `adivinanzasMoises`. El memorama arma las parejas a partir de las etapas: no hace falta otra lista.
+
+**Otro tema en Juegos.** Una entrada en `temasJuego` con ruta, marcas y variantes, más la pantalla en `src/app/juego/` y el componente en `src/components/catequesis/`. La tarjeta de la pestaña sale sola de ese arreglo. El juego nuevo llena la pantalla: no se envuelve en `Screen` si `Screen` desplaza.
+
+**Un video de catequesis.** No hace falta tocarlo en el repo. En el APK, Ajustes → Cargar video.
+
