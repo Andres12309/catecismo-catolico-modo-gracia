@@ -243,3 +243,10 @@ Los `require` de imágenes tienen que ser literales. Un camino armado con variab
 | blue | `#3D6B8C` | Iniciación |
 | muted | `#6E6256` | Texto secundario |
 
+### Convenciones de contenido
+
+- Una frase corta y original. No es un pie de foto ni una copia del catecismo.
+- La imagen enseña la fe y se muestra entera cuando hay que verla toda (`contentFit="contain"`). En la memoria, donde las dos copias son la misma, puede recortarse.
+- El nombre del archivo dice lo que la imagen representa, y las de un grupo viven en su carpeta.
+- Los juegos listos no usan `ScrollView`. Llenan la pantalla con flex. La pantalla general (`Screen`) sí desplaza, porque es una lista.
+
