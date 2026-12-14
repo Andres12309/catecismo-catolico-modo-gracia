@@ -48,7 +48,8 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 280
         }
-      ]
+      ],
+      "expo-audio"
     ],
     "experiments": {
       "typedRoutes": true,
