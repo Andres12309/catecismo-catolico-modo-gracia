@@ -42,6 +42,12 @@
       "nombre": "Hechos de los Apóstoles",
       "testamento": "nuevo",
       "queDiceLaIglesia": "Cuenta cómo el Espíritu Santo pone en camino a la Iglesia, desde Jerusalén hasta los confines."
+    },
+    {
+      "id": "cartas-paulinas",
+      "nombre": "Cartas de san Pablo",
+      "testamento": "nuevo",
+      "queDiceLaIglesia": "Pablo escribe a comunidades concretas. Les explica quién es Jesús y cómo se vive el bautismo."
     }
   ],
   "libros": [
