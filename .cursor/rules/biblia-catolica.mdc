@@ -1,0 +1,15 @@
+---
+description: Antes de un juego, una pregunta o una frase sobre la Biblia, consultar el JSON de la biblia católica
+alwaysApply: true
+---
+
+# Biblia católica del proyecto
+
+Antes de escribir o cambiar un juego, una pregunta, una frase o un orden sobre la Biblia o la historia de la salvación, lee `src/data/biblia-catolica.json` y síguelo.
+
+- El orden es el de `historia`, no el de las imágenes ni el de los nombres de archivo.
+- Cada pregunta nombra su `relato`. Queda claro de qué historia se habla.
+- Las opciones se entienden en catequesis: hechos y personas. Si el JSON dice «Dios ya estaba», no escribas «Alfa y Omega».
+- Al acertar, se muestra `porque`. Esa frase es la retroalimentación.
+- Lo que la Iglesia dice de un libro está en ese libro. No lo contradigas ni lo completes con otra doctrina.
+- Un libro con `deuterocanonico: true` también es Escritura para la Iglesia católica.
