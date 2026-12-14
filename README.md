@@ -148,3 +148,31 @@ Si se falla, la escena nombra la tabla (Dios o prójimo) y la imagen muestra el 
 
 Las de niños son de cuento: una acción, formas grandes, se leen de un vistazo. Las de adolescentes viven en `assets/mandamientos/adolescentes/` y cuentan la misma ley en situaciones de esa edad (el celular, el grupo, la Misa del domingo).
 
+### La historia de Moisés
+
+Un tema, seis etapas, tres variantes. No se divide por edad: las imágenes ya cuentan el relato.
+
+| Etapa | Qué enseña |
+| --- | --- |
+| La cesta | Dios guarda al niño en el río. |
+| La zarza | Arde y no se consume. Tierra santa, sandalias, envío al faraón. |
+| La Pascua | La noche de la liberación: el cordero y el pan sin levadura. |
+| El mar | El pueblo cruza en seco. |
+| El maná | Pan del cielo, no pan comprado. |
+| El Sinaí | La alianza y las dos tablas. |
+
+| Variante | Jugada |
+| --- | --- |
+| Memoria | Doce cartas, dos de cada etapa. Al unir una pareja se enciende la piedra y se dice la frase. |
+| Preguntas | Dieciocho preguntas, tres por etapa: dos de opción y una de verdadero o falso. |
+| Adivinanzas | Doce pistas, dos por etapa, sin imagen. La respuesta abre el porqué. |
+
+<p align="center">
+  <img src="assets/temas/r36.jpg" width="15%" alt="La cesta en el río" />
+  <img src="assets/temas/r37.jpg" width="15%" alt="La zarza ardiente" />
+  <img src="assets/temas/pascua.jpg" width="15%" alt="La Pascua" />
+  <img src="assets/temas/r41.jpg" width="15%" alt="El paso del mar" />
+  <img src="assets/moises/el-mana.jpg" width="15%" alt="El maná" />
+  <img src="assets/temas/r42.jpg" width="15%" alt="El Sinaí y las tablas" />
+</p>
+
