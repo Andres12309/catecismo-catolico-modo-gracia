@@ -268,3 +268,33 @@ Los `require` de imágenes tienen que ser literales. Un camino armado con variab
 
 El gestor es npm. Para dependencias de Expo se usa `npx expo install`, que fija la versión compatible con el SDK. No se usa `npm install` suelto para paquetes de Expo.
 
+## Empezar
+
+```bash
+npm install
+npx expo start --dev-client
+```
+
+El script `npm start` ya lanza el cliente de desarrollo. Hace falta un development build instalado: Expo Go no trae SQLite, video ni el resto de módulos nativos de este proyecto.
+
+Comprobaciones antes de dar una tarea por cerrada:
+
+```bash
+npx expo lint
+npx tsc --noEmit
+npx expo-doctor
+```
+
+Si las versiones nativas se desalinean: `npx expo install --fix`.
+
+| Script | Qué hace |
+| --- | --- |
+| `npm start` | Metro con cliente de desarrollo |
+| `npm run android` / `ios` | Compilación local |
+| `npm run web` | Expo web |
+| `npm run prebuild` | Genera `ios/` y `android/` |
+| `npm run lint` | ESLint con la config de Expo |
+| `npm run build:dev:android` | APK de desarrollo |
+| `npm run build:preview:android` | APK interno del canal preview |
+| `npm run build:prod:android` | Build de producción |
+
