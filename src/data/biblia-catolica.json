@@ -64,7 +64,8 @@
   ],
   "libros": [
     {"id": "genesis", "nombre": "Génesis", "sigla": "Gn", "testamento": "antiguo", "parte": "pentateuco", "orden": 1, "deuterocanonico": false, "queDiceLaIglesia": "Abre la Biblia: Dios crea el mundo, el ser humano le dice que no, y Dios empieza una promesa que no suelta.", "caracteristicas": ["La creación y los siete días", "Adán y Eva, el primer no y la promesa", "Abraham, Isaac, Jacob y José"], "lugarEnLaHistoria": "Es el comienzo de la historia de la salvación."},
-    {"id": "exodo", "nombre": "Éxodo", "sigla": "Ex", "testamento": "antiguo", "parte": "pentateuco", "orden": 2, "deuterocanonico": false, "queDiceLaIglesia": "Dios escucha a los esclavos, saca a Israel de Egipto y hace alianza con él en el Sinaí.", "caracteristicas": ["Moisés y la zarza", "La Pascua y el paso del mar", "Las tablas de la ley"], "lugarEnLaHistoria": "El pueblo pasa de la esclavitud a ser pueblo de Dios."}
+    {"id": "exodo", "nombre": "Éxodo", "sigla": "Ex", "testamento": "antiguo", "parte": "pentateuco", "orden": 2, "deuterocanonico": false, "queDiceLaIglesia": "Dios escucha a los esclavos, saca a Israel de Egipto y hace alianza con él en el Sinaí.", "caracteristicas": ["Moisés y la zarza", "La Pascua y el paso del mar", "Las tablas de la ley"], "lugarEnLaHistoria": "El pueblo pasa de la esclavitud a ser pueblo de Dios."},
+    {"id": "levitico", "nombre": "Levítico", "sigla": "Lv", "testamento": "antiguo", "parte": "pentateuco", "orden": 3, "deuterocanonico": false, "queDiceLaIglesia": "Enseña cómo el pueblo se acerca a Dios: el culto, el perdón y la vida santa.", "caracteristicas": ["Los sacrificios y los sacerdotes", "El día del perdón", "Amar al prójimo como a uno mismo"], "lugarEnLaHistoria": "Después de la alianza, Dios enseña a vivir cerca de él."}
   ],
   "historia": [
   ]
