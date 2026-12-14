@@ -120,3 +120,31 @@ Siete cruces, uno o dos por nivel. Las pistas usan el vocabulario de ese tramo, 
 
 La pestaña Juegos no parte por edades ni por niveles. Lista temas. El grupo de edad, cuando hace falta, se pregunta dentro del juego.
 
+### Los diez mandamientos
+
+Dos variantes. Al entrar se elige **Niños** o **Adolescentes**. Las fórmulas son las de la catequesis: I–III miran a Dios, IV–X al prójimo. Los mandamientos 6 y 9 se dicen con pudor (actos y pensamientos), sin detalle gráfico.
+
+| Variante | Jugada |
+| --- | --- |
+| La escena | Una pintura y tres frases. Hay que nombrar el mandamiento. |
+| La imagen | El título del mandamiento y tres pinturas. Hay que elegir la que corresponde. |
+
+Si se falla, la escena nombra la tabla (Dios o prójimo) y la imagen muestra el texto de la escena. Al acertar, la misma pintura se queda y aparece lo que esa escena enseña. Diez piedras marcan el avance. Al cierre, el puntaje individual o el podio.
+
+<p align="center">
+  <img src="assets/mandamientos/ninos/01-amar-a-dios.jpg" width="18%" alt="I. Amar a Dios" />
+  <img src="assets/mandamientos/ninos/02-nombre-de-dios.jpg" width="18%" alt="II. El nombre de Dios" />
+  <img src="assets/mandamientos/ninos/03-el-domingo.jpg" width="18%" alt="III. El domingo" />
+  <img src="assets/mandamientos/ninos/04-padre-y-madre.jpg" width="18%" alt="IV. Padre y madre" />
+  <img src="assets/mandamientos/ninos/05-no-hacer-dano.jpg" width="18%" alt="V. No hacer daño" />
+</p>
+<p align="center">
+  <img src="assets/mandamientos/ninos/06-cuidar-el-cuerpo.jpg" width="18%" alt="VI. Cuidar el cuerpo" />
+  <img src="assets/mandamientos/ninos/07-devolver-lo-ajeno.jpg" width="18%" alt="VII. Devolver lo ajeno" />
+  <img src="assets/mandamientos/ninos/08-decir-la-verdad.jpg" width="18%" alt="VIII. Decir la verdad" />
+  <img src="assets/mandamientos/ninos/09-cuidar-el-corazon.jpg" width="18%" alt="IX. Cuidar el corazón" />
+  <img src="assets/mandamientos/ninos/10-no-envidiar.jpg" width="18%" alt="X. No envidiar" />
+</p>
+
+Las de niños son de cuento: una acción, formas grandes, se leen de un vistazo. Las de adolescentes viven en `assets/mandamientos/adolescentes/` y cuentan la misma ley en situaciones de esa edad (el celular, el grupo, la Misa del domingo).
+
