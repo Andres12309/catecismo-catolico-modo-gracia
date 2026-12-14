@@ -176,3 +176,13 @@ Un tema, seis etapas, tres variantes. No se divide por edad: las imágenes ya cu
   <img src="assets/temas/r42.jpg" width="15%" alt="El Sinaí y las tablas" />
 </p>
 
+## Ajustes, actualizaciones y videos
+
+Ajustes muestra versión, número de compilación, canal, runtime y el identificador corto de la actualización que está corriendo.
+
+**Buscar actualización** consulta EAS Update. Si hay un paquete nuevo de JavaScript y recursos para ese runtime, lo descarga y reinicia. En el cliente de desarrollo el botón explica que ahí no se descargan: el APK del canal preview sí puede.
+
+**Cargar video** abre el selector del teléfono, copia el archivo al almacenamiento de la app y anota título y ruta en SQLite (`modo-gracia.db`, tablas `ajustes` y `videos`). La reproducción usa `expo-video` con la imagen completa (`contain`). Se puede quitar un video desde la misma lista.
+
+La base no se abre al arrancar. Si el binario todavía no trae `expo-sqlite`, la pantalla lo dice y el resto de la app sigue.
+
