@@ -15,7 +15,8 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.tecnosolutions.modogracia"
+      "bundleIdentifier": "com.tecnosolutions.modogracia",
+      "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
