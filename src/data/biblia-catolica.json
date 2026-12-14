@@ -54,6 +54,12 @@
       "nombre": "Cartas católicas",
       "testamento": "nuevo",
       "queDiceLaIglesia": "Son cartas para toda la Iglesia: la fe se muestra en las obras, en la esperanza y en el amor."
+    },
+    {
+      "id": "apocalipsis",
+      "nombre": "Apocalipsis",
+      "testamento": "nuevo",
+      "queDiceLaIglesia": "No es un calendario de desastres. Dice que Jesús vence y que Dios se queda con su pueblo."
     }
   ],
   "libros": [
