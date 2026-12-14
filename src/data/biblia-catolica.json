@@ -18,6 +18,12 @@
       "nombre": "Libros históricos",
       "testamento": "antiguo",
       "queDiceLaIglesia": "Cuentan cómo el pueblo vive la tierra, los reyes, el destierro y la vuelta. Dios sigue actuando en esa historia."
+    },
+    {
+      "id": "sapienciales",
+      "nombre": "Libros sapienciales",
+      "testamento": "antiguo",
+      "queDiceLaIglesia": "Enseñan a rezar y a vivir con sabiduría. No son un relato seguido: son oración, consejo y pregunta delante de Dios."
     }
   ],
   "libros": [
