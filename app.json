@@ -6,6 +6,9 @@
     "runtimeVersion": {
       "policy": "appVersion"
     },
+    "updates": {
+      "url": "https://u.expo.dev/e3568a2b-6f52-4bcc-9908-506589615f2e"
+    },
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "modogracia",
