@@ -119,7 +119,7 @@ export const temasBase: TemaBase[] = [
   t('i-perdon-casa', 'iniciacion', 'i-casa', 30, 3, 'Perdón en casa', 'En casa también pedimos perdón.'),
 
   t('r01', 'reconciliacion', 'r-dios', 1, 1, 'Dios ya estaba', 'Antes de que hubiera mundo, Dios ya estaba. El mundo empezó. Dios no.', 'r01'),
-  t('r02', 'reconciliacion', 'r-dios', 2, 1, 'Dios es mayor', 'Ninguna criatura es mayor que Dios. Todo lo creado cabe en su mano, y Él está por encima de todo.', 'r02'),
+  t('r02', 'reconciliacion', 'r-dios', 2, 1, 'Dios es mayor', 'Nada de lo creado es más grande que Dios. El sol, los reyes y todo lo demás los hizo él.', 'r02'),
   t('r03', 'reconciliacion', 'r-trinidad', 3, 1, 'Tres Personas', 'Hay un solo Dios en tres Personas: el Padre, el Hijo y el Espíritu Santo. Son distintas, y las tres son el único Dios.', 'r03'),
   t('r04', 'reconciliacion', 'r-trinidad', 4, 1, 'El Padre', 'El Padre es el creador del cielo y de la tierra. Todo existe porque Él lo quiere, y Él lo sostiene.', 'r04'),
   t('r05', 'reconciliacion', 'r-trinidad', 5, 1, 'El Hijo', 'El Hijo de Dios se hizo verdadero hombre y vivió entre nosotros. Por amor entregó su vida en la cruz.', 'r05'),
