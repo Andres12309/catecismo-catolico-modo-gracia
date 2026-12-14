@@ -49,6 +49,7 @@
     "ios": "expo run:ios",
     "ios:device": "expo run:ios --device",
     "web": "expo start --web",
+    "prebuild": "expo prebuild",
     "lint": "expo lint"
   },
   "private": true
