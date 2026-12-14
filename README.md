@@ -228,3 +228,18 @@ Los módulos nativos que pueden faltar en un cliente viejo (`expo-sqlite`, `expo
 
 Los `require` de imágenes tienen que ser literales. Un camino armado con variables no lo resuelve el empaquetador.
 
+### Paleta
+
+| Token | Hex | Uso |
+| --- | --- | --- |
+| ink | `#1C2434` | Texto principal |
+| navy | `#243352` | Barras, hero, splash |
+| gold | `#8C6A2F` | Acento |
+| goldSoft | `#E7D3A1` | Indicador de pestaña, kicker |
+| cream | `#F6F0E6` | Fondo |
+| paper | `#FFFBF5` | Tarjetas |
+| terracotta | `#B85C38` | Confirmación |
+| green | `#2F6F5E` | Reconciliación |
+| blue | `#3D6B8C` | Iniciación |
+| muted | `#6E6256` | Texto secundario |
+
