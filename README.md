@@ -96,7 +96,7 @@ La partida se abre en `/partida` con el nivel, el modo, los temas y los equipos 
 | Modo | Mínimo | Cupo | Qué ocurre |
 | --- | --- | --- | --- |
 | Memoria | 2 | 8 | Parejas de la misma escena. En Reconciliación el cupo sube a 18. |
-| Ordenar | 3 | 6 | Poner las escenas en el orden del relato. En Reconciliación, 12. |
+| Ordenar | 3 | 6 | Poner las escenas en el orden del relato. En Reconciliación las preguntas salen de `src/data/biblia-catolica.json`: cada una nombra la historia y, al acertar, explica el paso. |
 | Mostrar | 1 | 16 | Pasar la imagen y la frase, para contar. En Reconciliación, 18. |
 | ¿Cuál? | 1 | 10 | Elegir la imagen que corresponde a la frase. En Reconciliación, 12. |
 | Cruces | — | 1 | Crucigrama fijo del nivel. |
